@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores */
+  --color-ratita-primary: #5C4033;
+  --color-ratita-bg: #F2E8DD;
+  --color-ratita-accent: #8B6F47;
+  --color-ratita-success: #059669;
+  --color-ratita-income: #059669;
+  --color-ratita-expense: #DC2626;
+  --color-ratita-text: #374151;
+  --color-ratita-text-light: #6B7280;
+  --color-ratita-border: #E5E7EB;
+  /* KeyFrames */
+  @keyframes slideUp {
+    '0%': { transform: 'translateY(100%)', opacity: '0' },
+    '100%': { transform: 'translateY(0)', opacity: '1' }
+  }
+  @keyframes fadeIn {
+      '0%': { opacity: '0', transform: 'translateY(10px)' },
+      '100%': { opacity: '1', transform: 'translateY(0)' }
+  }
+  @keyframes scaleIn {
+      '0%': { transform: 'scale(0.95)', opacity: '0' },
+      '100%': { transform: 'scale(1)', opacity: '1' }
+  }
+  @keyframes pulseGentle {
+    '0%, 100%': { transform: 'scale(1)' },
+    '50%': { transform: 'scale(1.02)' }
+  }
+  @keyframes slideIn {
+    '0%': { opacity: '0', transform: 'translateX(-20px)' },
+    '100%': { opacity: '1', transform: 'translateX(0)' }
+  }
+}
+
+/* Animaciones CSS puras para simular interactividad */
+.installments-section {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+  opacity: 0;
+}
+
+.installments-toggle:checked ~ .installments-section {
+  max-height: 200px;
+  opacity: 1;
+}
+
+.category-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(92, 64, 51, 0.15);
+}
+
+.category-chip.selected {
+  background-color: #5C4033;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(92, 64, 51, 0.3);
+}
+
+.amount-input:focus {
+  outline: none;
+  border-bottom: 2px solid #5C4033;
+}
+
+.floating-button {
+  box-shadow: 0 4px 20px rgba(92, 64, 51, 0.3);
+}
+
+.floating-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(92, 64, 51, 0.4);
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
