@@ -33,7 +33,7 @@ const handleAddClick = () => {
       <!-- Análisis -->
       <router-link to="/analysis" class="flex flex-col items-center justify-center w-full h-16 text-ratita-text-light hover:bg-ratita-primary/5 transition-colors duration-200">
         <AreaChart class="w-6 h-6 mb-1" />
-        <span class="text-xs">Análisis</span>
+        <span class="text-xs text-ratita-text-light">Futuro</span>
       </router-link>
 
       <!-- Ajustes -->

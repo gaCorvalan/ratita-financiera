@@ -1,6 +1,7 @@
 <script setup>
 import { ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
+import AppHeader from './components/layout/AppHeader.vue';
 import FooterNavigation from './components/ui/FooterNavigation.vue';
 import AddExpense from './views/AddExpense.vue';
 
@@ -26,6 +27,8 @@ watch(() => route.path, (newPath) => {
 
 <template>
   <div class="font-sans bg-ratita-light-bg text-ratita-text-primary min-h-screen">
+    <AppHeader />
+    
     <main class="pb-24 max-w-screen-sm mx-auto">
       <router-view />
     </main>
